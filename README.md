@@ -1,75 +1,117 @@
-# React + TypeScript + Vite
+# WebCarros
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Plataforma web para divulgação e gerenciamento de anúncios de veículos, permitindo que usuários tenham acesso a uma vitrine de carros novos e usados e possam cadastrar seus próprios anúncios.
 
-Currently, two official plugins are available:
+## 🚗 Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O **WebCarros** é uma aplicação desenvolvida com React e TypeScript, com foco na criação de uma plataforma de anúncios automotivos.
 
-## React Compiler
+O projeto contempla uma interface para visualização de veículos, autenticação de usuários e uma área administrativa para gerenciamento e cadastro de anúncios.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Funcionalidades
 
-## Expanding the ESLint configuration
+- Vitrine de veículos anunciados.
+- Busca de veículos por nome.
+- Cadastro e autenticação de usuários.
+- Controle de acesso às páginas privadas.
+- Área administrativa para gerenciamento de anúncios.
+- Formulário para cadastro de veículos.
+- Upload e visualização de imagens dos veículos.
+- Validação de formulários.
+- Exibição de informações como modelo, ano, quilometragem, preço e localização.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tecnologias utilizadas
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Tecnologia | Aplicação |
+|---|---|
+| React 19 | Construção da interface |
+| TypeScript | Tipagem estática |
+| Vite | Ambiente de desenvolvimento e build |
+| Tailwind CSS 4 | Estilização |
+| Firebase | Autenticação |
+| Cloudinary | Hospedagem de imagens |
+| React Router DOM | Gerenciamento de rotas |
+| React Hook Form | Gerenciamento de formulários |
+| Zod | Validação de dados |
+| React Icons | Ícones |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 📂 Estrutura do projeto
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+webcarros/
+├── public/
+├── src/
+│   ├── components/
+│   ├── contexts/
+│   ├── pages/
+│   │   ├── Car/
+│   │   ├── Dashboard/
+│   │   │   └── New/
+│   │   ├── Home/
+│   │   ├── Login/
+│   │   ├── Register/
+│   │   └── NotFound/
+│   ├── routes/
+│   ├── services/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── package.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Instalação e execução
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Pré-requisitos
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Node.js
+- npm
 
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/cleanthob/webcarros.git
 ```
+
+### 2. Entre na pasta do projeto
+
+```bash
+cd webcarros
+```
+
+### 3. Instale as dependências
+
+```bash
+npm install
+```
+
+### 4. Execute a aplicação
+
+```bash
+npm run dev
+```
+
+A aplicação estará disponível no endereço informado pelo Vite, geralmente:
+
+```text
+http://localhost:5173
+```
+
+## 📦 Scripts disponíveis
+
+| Comando | Descrição |
+|---|---|
+| `npm run dev` | Inicia o ambiente de desenvolvimento |
+| `npm run build` | Gera a versão de produção |
+| `npm run preview` | Executa uma prévia da build |
+| `npm run lint` | Executa a análise estática do código |
+
+## 🎯 Objetivo
+
+O projeto tem como objetivo aplicar conhecimentos de desenvolvimento front-end, organização de componentes, gerenciamento de rotas, autenticação de usuários, validação de formulários e integração com serviços externos.
+
+---
+
+**Desenvolvido por Cleantho Beltrão**
+
+[GitHub](https://github.com/cleanthob) · [LinkedIn](https://www.linkedin.com/in/cleantho-beltrao/)
